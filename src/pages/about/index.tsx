@@ -14,6 +14,9 @@ import Niya from "../../assets/images/Niya-headShot.png";
 import TiffanyCookKing from "../../assets/images/tiffany-cook-king-profile-photo.png";
 import TiffanyCookKingBioContent from "../../components/professionalBio/tiffanyCookKingBioContent";
 import TiffanyCookKingProfessionalJourney from "../../components/professionalBio/tiffanyCookKingProfessionalJourney";
+import ArelisBioContent from "../../components/professionalBio/arelisBioContent";
+import ArelisProfessionalJourney from "../../components/professionalBio/arelisProfessionalJourney";
+import ArelisHeadshot from "../../assets/images/arelis-keszthelyi-headshot.jpg";
 import { MEDIA } from "../../constants/media";
 
 export default function AboutMe() {
@@ -67,6 +70,17 @@ export default function AboutMe() {
           "name": "Tiffany Cook-King",
           "jobTitle": "Licensed Master Social Worker",
           "description": "Accepting new clients under the clinical supervision of Dr. Kendra Roberson"
+        },
+        {
+          "@type": "Person",
+          "name": "Arelis Keszthelyi",
+          "jobTitle": "Clinical Mental Health Counseling Graduate Intern (M.Ed.)",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Valdosta State University"
+          },
+          "description": "Accepting new clients under the clinical supervision of Tiffany Luke, LPC, CPCS",
+          "image": new URL(ArelisHeadshot, "https://r3counseling.com/").href
         }
       ]
     };
@@ -156,6 +170,23 @@ export default function AboutMe() {
             imageSrc={TiffanyCookKing}
             content={TiffanyCookKingBioContent}
             content2={TiffanyCookKingProfessionalJourney}
+          />
+        </Col>
+        <Col className="gutter-row" xs={24} sm={12} lg={6} style={{ display: "flex" }}>
+          <ProfessionalBio
+            title="Arelis Keszthelyi"
+            description={
+              <>
+                Clinical Mental Health Counseling Graduate Intern (M.Ed.) <br />
+                Valdosta State University <br />
+                Under the Clinical Supervision of Tiffany Luke, LPC, CPCS <br />
+                <br />
+                <strong>(ACCEPTING NEW CLIENTS)</strong>
+              </>
+            }
+            imageSrc={ArelisHeadshot}
+            content={ArelisBioContent}
+            content2={ArelisProfessionalJourney}
           />
         </Col>
       </Row>
