@@ -2,6 +2,36 @@ import React from "react";
 import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import Offerings from "./index";
+import IndividualTherapyPhoto from "../../assets/images/individual-therapy.jpg";
+
+test.each([false, true])(
+  "shows the updated Individual Therapy fee and photo (mobile: %s)",
+  (isMobile) => {
+    render(
+      <MemoryRouter>
+        <Offerings isMobile={isMobile} />
+      </MemoryRouter>
+    );
+
+    const heading = screen.getByRole("heading", { name: "Individual Therapy" });
+    const card = heading.closest(".ant-card") as HTMLElement;
+    const details = within(card).getByText(
+      "Duration: 1 Hour; Private Pay Fee: Range $195–$100; sliding scale and equity scale rates available."
+    );
+    expect(details.tagName).toBe("STRONG");
+    expect(details).toHaveStyle({ color: "#839abf" });
+    expect(within(card).getByText(/Let’s talk one-on-one/)).toHaveTextContent(
+      "Let’s talk one-on-one in a safe, non-judgmental, relaxed, and supportive environment. Allow me to gain an understanding of your past and present experiences through your lens. Let’s explore the impact of your emotions and thoughts on present behaviors. Let’s align to RELEASE, RESTORE and REDEFINE the next phase of your journey!"
+    );
+    const layout = heading.closest(".offerings-card-layout") as HTMLElement;
+    const photo = within(layout).getByRole("img", { name: "Individual Therapy" });
+    expect(photo).toHaveAttribute("src", IndividualTherapyPhoto);
+    expect(photo).toHaveAttribute("alt", "Individual Therapy");
+    expect(
+      photo.closest(".offerings-card-media") as HTMLElement
+    ).not.toHaveStyle("--offerings-image-position: 50% 10%");
+  }
+);
 
 test.each([false, true])(
   "shows the Season of Becoming offering and interest link (mobile: %s)",

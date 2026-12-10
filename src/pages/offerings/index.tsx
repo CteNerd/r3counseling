@@ -11,7 +11,7 @@ import Consulting from "../../assets/images/girl-talk.png";
 import ClinicalConsultCorner from "../../components/Offerings/clinicalConsultCorner";
 import Bowls from "../../assets/images/Tiffany-playing-bowls.png";
 import WellnessBooster from "../../components/Offerings/wellnessBooster";
-import Tiffany from "../../assets/images/Tiffany-sitting.png";
+import IndividualTherapyPhoto from "../../assets/images/individual-therapy.jpg";
 import IndividualTherapy from "../../components/Offerings/individualTherapy";
 import PrivateWellnessExperience from "../../assets/images/private-wellness-experience.png";
 import PrivateWellnessExperienceAlt from "../../assets/images/2026/dji_mimo_20260221_113146_20260221113147_1771693822704_photo.JPG";
@@ -399,8 +399,7 @@ export default function Offerings(props: Props) {
         {/* </Col> */}
         {/* <Col span={24}> */}
         <CardWithLeftImage
-          imageSrc={Tiffany}
-          imageObjectPosition="50% 10%"
+          imageSrc={IndividualTherapyPhoto}
           title="Individual Therapy"
           content={IndividualTherapy}
         />
