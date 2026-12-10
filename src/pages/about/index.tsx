@@ -5,7 +5,7 @@ import ProfessionalBio from "../../components/professionalBio/professionalBio";
 import TiffanyBioContent from "../../components/professionalBio/tiffanyBioContent";
 import TiffanyProfessionalJourney from "../../components/professionalBio/tiffanyProfessionalJourney";
 import { Col, Row } from "antd";
-import Nicole from "../../assets/images/Nicole Thoms Fuentes - Profile Photo.png";
+import Nicole from "../../assets/images/nicole-thoms-fuentes-headshot.jpg";
 import NicoleBioContent from "../../components/professionalBio/nicoleBioContent";
 import NicoleProfessionalJourney from "../../components/professionalBio/nicoleProfesssionalJourney";
 import NiyaBioContent from "../../components/professionalBio/niyaBioContent";
@@ -134,7 +134,7 @@ export default function AboutMe() {
               </>
             }
             imageSrc={Nicole}
-            imagePosition="center 60%"
+            imagePosition="center 25%"
             content={NicoleBioContent}
             content2={NicoleProfessionalJourney}
           />
