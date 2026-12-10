@@ -1,25 +1,33 @@
 const WellnessBooster = (
   <div>
-    {/* <h2>Empower Her: Women's Trauma Healing Group</h2> */}
     <p>
-      Join us for EmpowerHer: Women's Trauma Healing Group, an 8-week journey
-      designed to foster healing and understanding in a supportive environment.
-      Each 90-minute session explores a different aspect of trauma recovery,
-      from understanding the impacts of trauma to engaging in transformative
-      healing practices. Together, we'll delve into trauma-conscious movement,
-      breathwork, and sound meditation, alongside traditional support circles,
-      creating a holistic approach to healing both body and mind. Discover
-      empowerment and healing through restoring and renewing with us!!
-      <br />
-      <br />
+      An eight-week, intimate, virtual support group for women with ADHD
+      navigating perimenopause and menopause. This group offers an intentional
+      space for women to connect, gain a deeper understanding of their
+      experiences, develop practical strategies, and feel supported while being
+      in community during this season of life. This is a facilitated, closed
+      support group, not group psychotherapy or individualized mental health
+      treatment.
+    </p>
+    <p>
       <strong style={{ color: "#839abf" }}>
-        Duration: 90 minutes; 8-weeks; Closed Group; Fees: Private Pay $60 per
-        session
+        Duration: 8 weeks
         <br />
+        Dates: February 24 – April 14, 2027
         <br />
-        Stay tuned for new dates.
+        Schedule: Wednesdays, 7:00 PM – 8:30 PM ET
+        <br />
+        Location: Virtual
+        <br />
+        Cost: $70.00 per week / $560.00 paid in full
       </strong>
     </p>
+    <a
+      className="offerings-link-button"
+      href="https://hushforms.com/r3-season-of-becoming"
+    >
+      Express Interest
+    </a>
   </div>
 );
 

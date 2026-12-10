@@ -110,9 +110,9 @@ export default function Offerings(props: Props) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "EmpowerHer: Women's Trauma Healing Group",
+                  name: "Season of Becoming Support Group",
                   description:
-                    "An 8-week trauma healing group blending support circles, movement, breathwork, and sound meditation.",
+                    "An eight-week, intimate, virtual support group for women with ADHD navigating perimenopause and menopause. This facilitated, closed support group is not group psychotherapy or individualized mental health treatment.",
                 },
               },
               {
@@ -392,7 +392,7 @@ export default function Offerings(props: Props) {
           <CardWithRightImage
             // heroTitle="Wellness Booster"
             imageSrc={Bowls}
-            title="EmpowerHer: Women's Trauma Healing Group"
+            title="Season of Becoming Support Group"
             content={WellnessBooster}
           />
         </Row>
