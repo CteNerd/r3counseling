@@ -9,6 +9,7 @@ interface ProfessionalBioProps {
   description: JSX.Element;
   imageSrc: string;
   imagePosition?: string;
+  imageFit?: "cover" | "contain";
   content: JSX.Element;
   content2: JSX.Element;
 }
@@ -18,6 +19,7 @@ const ProfessionalBio: React.FC<ProfessionalBioProps> = ({
   description,
   imageSrc,
   imagePosition,
+  imageFit,
   content,
   content2,
 }) => {
@@ -60,7 +62,7 @@ const ProfessionalBio: React.FC<ProfessionalBioProps> = ({
               alt={`${title}, therapist at R3 Counseling`}
               src={imageSrc}
               className="bio-image"
-              style={imagePosition ? { objectPosition: imagePosition } : undefined}
+              style={{ objectPosition: imagePosition, objectFit: imageFit }}
               loading="lazy"
             />
             <div

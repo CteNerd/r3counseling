@@ -52,3 +52,20 @@ test("adds Arelis's profile with her complete biography and employee schema", ()
   unmount();
   expect(document.head.contains(schemaScript)).toBe(false);
 });
+
+test("fits only Arelis's portrait within the existing image container", () => {
+  render(<AboutMe />);
+  const image = screen.getByRole("img", {
+    name: "Arelis Keszthelyi, therapist at R3 Counseling",
+  });
+  expect(image).toHaveClass("bio-image");
+  expect(image.parentElement).toHaveClass("bio-image-container");
+  expect(image).toHaveStyle({ objectFit: "contain" });
+
+  ["Tiffany Luke", "Nicole Thoms Fuentes", "Niya Burnette", "Tiffany Cook-King"].forEach((name) => {
+    const otherImage = screen.getByRole("img", {
+      name: `${name}, therapist at R3 Counseling`,
+    });
+    expect(otherImage.style.objectFit).toBe("");
+  });
+});
