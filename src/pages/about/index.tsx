@@ -185,6 +185,7 @@ export default function AboutMe() {
               </>
             }
             imageSrc={ArelisHeadshot}
+            imageFit="contain"
             content={ArelisBioContent}
             content2={ArelisProfessionalJourney}
           />
