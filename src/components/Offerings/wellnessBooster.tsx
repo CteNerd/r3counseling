@@ -1,3 +1,9 @@
+import { Link } from "react-router-dom";
+import {
+  SEASON_OF_BECOMING_INTEREST_URL,
+  SEASON_OF_BECOMING_PATH,
+} from "../../constants/seasonOfBecoming";
+
 const WellnessBooster = (
   <div>
     <p>
@@ -22,12 +28,12 @@ const WellnessBooster = (
         Cost: $70.00 per week / $560.00 paid in full
       </strong>
     </p>
-    <a
-      className="offerings-link-button"
-      href="https://hushforms.com/r3-season-of-becoming"
-    >
+    <a className="offerings-link-button" href={SEASON_OF_BECOMING_INTEREST_URL}>
       Express Interest
-    </a>
+    </a>{" "}
+    <Link className="offerings-link-button" to={SEASON_OF_BECOMING_PATH}>
+      Learn More
+    </Link>
   </div>
 );
 

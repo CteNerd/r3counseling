@@ -1,0 +1,133 @@
+.season-of-becoming {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--text-dark);
+}
+
+.season-of-becoming-header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.season-of-becoming-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(220px, 32vw, 400px);
+  width: 100%;
+  padding: 16px;
+  background-color: #44382d;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-sm);
+}
+
+.season-of-becoming-subtitle {
+  max-width: 100%;
+  font-family: LucidaHandwriting, "Josefin Sans", sans-serif;
+  font-size: 26px;
+  line-height: 1.5;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.72);
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.season-of-becoming-header h1 {
+  margin-top: 24px;
+}
+
+.season-of-becoming-intro,
+.season-of-becoming-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  text-align: left;
+  margin: 24px 0 40px;
+}
+
+.season-of-becoming-copy,
+.season-of-becoming-details {
+  line-height: 1.65;
+}
+
+.season-of-becoming-flyer {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 480px;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+.season-of-becoming-details {
+  align-items: start;
+}
+
+.season-of-becoming-details li {
+  margin-bottom: 8px;
+}
+
+.season-of-becoming-facts {
+  list-style: none;
+  padding-left: 0;
+}
+
+.season-of-becoming-interest {
+  text-align: center;
+  padding: 24px 16px;
+  background: var(--banner-bg);
+  border-radius: var(--radius-sm);
+}
+
+.season-of-becoming-interest p {
+  max-width: 65ch;
+  margin: 0 auto 12px;
+}
+
+.season-of-becoming-cta {
+  display: inline-block;
+  background-color: #4f6f8f;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.season-of-becoming-cta:hover,
+.season-of-becoming-cta:focus {
+  background-color: #3f5f7e;
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .season-of-becoming {
+    padding: 12px;
+  }
+
+  .season-of-becoming-intro,
+  .season-of-becoming-details {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .season-of-becoming-header h1 {
+    font-size: 28px;
+  }
+
+  .season-of-becoming-hero {
+    padding: 10px;
+  }
+
+  .season-of-becoming-subtitle {
+    font-size: 18px;
+    padding: 10px;
+  }
+}

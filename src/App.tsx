@@ -30,6 +30,8 @@ import ReferralPartners from "./pages/referral-partners";
 import ClinicalSupervision from "./pages/clinical-supervision";
 import CommunityWellness from "./pages/community-wellness";
 import { MEDIA } from "./constants/media";
+import SeasonOfBecoming from "./pages/season-of-becoming";
+import { SEASON_OF_BECOMING_PATH } from "./constants/seasonOfBecoming";
 
 const BASE_URL = "https://r3counseling.com";
 const DEFAULT_SOCIAL_IMAGE = MEDIA.logoSocial;
@@ -59,6 +61,11 @@ const ROUTE_SEO: Record<string, RouteSeoConfig> = {
     title: "Events | Release Restore Redefine Counseling",
     description:
       "Discover upcoming support groups, wellness gatherings, and community events hosted by Release Restore Redefine Counseling.",
+  },
+  [SEASON_OF_BECOMING_PATH]: {
+    title: "Season of Becoming Support Group | R3 Counseling",
+    description:
+      "An eight-week virtual support group for women with ADHD navigating perimenopause and menopause, February 24 – April 14, 2027. Express interest with R3 Counseling.",
   },
   "/contact": {
     title: "Contact | Release Restore Redefine Counseling | Kennesaw, GA",
@@ -438,6 +445,9 @@ function App() {
               </Route>
               <Route path="/events">
                 <Events />
+              </Route>
+              <Route exact path={SEASON_OF_BECOMING_PATH}>
+                <SeasonOfBecoming />
               </Route>
               <Route path="/contact">
                 <Contact />

@@ -106,3 +106,42 @@ button.close {
   outline-offset: 2px;
   border-radius: 4px;
 }
+
+/* Keep the flyer enlargement and navigation as separate interactive controls. */
+.season-of-becoming-event {
+  cursor: default;
+}
+
+.season-of-becoming-event-flyer,
+.season-of-becoming-event-flyer:hover {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
+.season-of-becoming-event-flyer img {
+  display: block;
+  object-fit: contain;
+}
+
+.season-of-becoming-event-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 16px;
+  border-radius: 4px;
+  background-color: #4f6f8f;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.season-of-becoming-event-link:hover,
+.season-of-becoming-event-link:focus {
+  background-color: #3f5f7e;
+  color: #fff;
+  text-decoration: underline;
+}
