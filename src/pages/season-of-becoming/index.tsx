@@ -30,11 +30,18 @@ export default function SeasonOfBecoming() {
           className="season-of-becoming-hero"
           style={{ backgroundImage: `url(${SeasonOfBecomingHero})` }}
         >
-          <p className="season-of-becoming-subtitle">
-            Navigating ADHD Through Perimenopause and Menopause
+          <p className="season-of-becoming-hero-title">
+            <span className="season-of-becoming-hero-presenter">
+              R3 Counseling Presents:
+            </span>{" "}
+            <span className="season-of-becoming-hero-season">Season of</span>{" "}
+            <span className="season-of-becoming-hero-script">Becoming</span>
           </p>
         </div>
         <h1>Season of Becoming Support Group</h1>
+        <p className="season-of-becoming-subtitle">
+          Navigating ADHD Through Perimenopause and Menopause
+        </p>
       </header>
 
       <section className="season-of-becoming-intro">
