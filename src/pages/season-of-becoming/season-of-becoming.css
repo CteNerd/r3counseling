@@ -11,29 +11,84 @@
 }
 
 .season-of-becoming-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: clamp(220px, 32vw, 400px);
   width: 100%;
   padding: 16px;
-  background-color: #44382d;
+  background-color: #f5e6d3;
   background-size: cover;
   background-position: center;
   border-radius: var(--radius-sm);
 }
 
-.season-of-becoming-subtitle {
+.season-of-becoming-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 248, 235, 0.86),
+    rgba(244, 223, 199, 0.78)
+  );
+}
+
+.season-of-becoming-hero-title {
   max-width: 100%;
-  font-family: LucidaHandwriting, "Josefin Sans", sans-serif;
-  font-size: 26px;
-  line-height: 1.5;
-  color: #fff;
-  background-color: rgba(0, 0, 0, 0.72);
-  padding: 12px 20px;
-  border-radius: var(--radius-sm);
   margin: 0;
-  overflow-wrap: break-word;
+  padding: 12px;
+  color: #24221e;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.season-of-becoming-hero-presenter,
+.season-of-becoming-hero-season,
+.season-of-becoming-hero-script {
+  display: block;
+}
+
+.season-of-becoming-hero-presenter {
+  margin-bottom: 16px;
+  font-size: clamp(12px, 1.7vw, 19px);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.season-of-becoming-hero-presenter::after {
+  content: "";
+  display: block;
+  width: 64px;
+  margin: 10px auto 0;
+  border-top: 1px solid currentColor;
+}
+
+.season-of-becoming-hero-season {
+  font-size: clamp(25px, 5.5vw, 66px);
+  font-weight: 600;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.season-of-becoming-hero-script {
+  font-family: LucidaHandwriting, cursive;
+  font-size: clamp(24px, 4.3vw, 54px);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.season-of-becoming-subtitle {
+  font-size: 22px;
+  font-style: italic;
+  color: var(--primary-dark);
+  margin-bottom: 0;
 }
 
 .season-of-becoming-header h1 {
@@ -126,8 +181,11 @@
     padding: 10px;
   }
 
+  .season-of-becoming-hero-title {
+    padding: 8px 4px;
+  }
+
   .season-of-becoming-subtitle {
-    font-size: 18px;
-    padding: 10px;
+    font-size: 19px;
   }
 }

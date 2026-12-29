@@ -22,8 +22,14 @@ test("renders the Season of Becoming direct route and its SEO and interest links
     const tagline = screen.getByText(
       "Navigating ADHD Through Perimenopause and Menopause"
     );
-    expect(tagline.parentElement).toHaveClass("season-of-becoming-hero");
-    expect(tagline.parentElement).toHaveStyle({
+    expect(tagline).toHaveClass("season-of-becoming-subtitle");
+    const heroTitle = screen.getByText("R3 Counseling Presents:").parentElement;
+    expect(heroTitle).toHaveTextContent(
+      "R3 Counseling Presents: Season of Becoming"
+    );
+    expect(heroTitle).toHaveClass("season-of-becoming-hero-title");
+    expect(heroTitle?.parentElement).toHaveClass("season-of-becoming-hero");
+    expect(heroTitle?.parentElement).toHaveStyle({
       backgroundImage: `url(${SeasonOfBecomingHero})`,
     });
     expect(
