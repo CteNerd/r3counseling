@@ -1,6 +1,7 @@
 import React from "react";
 import { render, screen } from "@testing-library/react";
 import App from "./App";
+import SeasonOfBecomingHero from "./assets/images/Tiffany-playing-bowls.png";
 
 test("renders homepage hero heading", () => {
   render(<App />);
@@ -18,6 +19,13 @@ test("renders the Season of Becoming direct route and its SEO and interest links
     expect(
       screen.getByRole("heading", { name: "Season of Becoming Support Group" })
     ).toBeInTheDocument();
+    const tagline = screen.getByText(
+      "Navigating ADHD Through Perimenopause and Menopause"
+    );
+    expect(tagline.parentElement).toHaveClass("season-of-becoming-hero");
+    expect(tagline.parentElement).toHaveStyle({
+      backgroundImage: `url(${SeasonOfBecomingHero})`,
+    });
     expect(
       screen.getByText(
         /not group psychotherapy or individualized mental health treatment/i

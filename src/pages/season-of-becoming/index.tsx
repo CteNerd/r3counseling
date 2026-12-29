@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import SeasonOfBecomingHero from "../../assets/images/Tiffany-playing-bowls.png";
 import SeasonOfBecomingFlyer from "../../assets/images/2027/season-of-becoming-support-group.png";
 import {
   SEASON_OF_BECOMING_FLYER_DESCRIPTION,
@@ -25,10 +26,15 @@ export default function SeasonOfBecoming() {
   return (
     <main className="season-of-becoming">
       <header className="season-of-becoming-header">
+        <div
+          className="season-of-becoming-hero"
+          style={{ backgroundImage: `url(${SeasonOfBecomingHero})` }}
+        >
+          <p className="season-of-becoming-subtitle">
+            Navigating ADHD Through Perimenopause and Menopause
+          </p>
+        </div>
         <h1>Season of Becoming Support Group</h1>
-        <p className="season-of-becoming-subtitle">
-          Navigating ADHD Through Perimenopause and Menopause
-        </p>
       </header>
 
       <section className="season-of-becoming-intro">
