@@ -68,6 +68,7 @@ test.each([false, true])(
     expect(
       within(card).getByRole("link", { name: "Express Interest" })
     ).toHaveAttribute("href", "https://hushforms.com/r3-season-of-becoming");
+    expect(within(card).getByRole("link", { name: "Learn More" })).toHaveAttribute("href", "/season-of-becoming");
     expect(screen.queryByText(/EmpowerHer/i)).not.toBeInTheDocument();
   }
 );

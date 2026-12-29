@@ -1,4 +1,10 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import SeasonOfBecomingFlyer from "../../assets/images/2027/season-of-becoming-support-group.png";
+import {
+  SEASON_OF_BECOMING_FLYER_DESCRIPTION,
+  SEASON_OF_BECOMING_PATH,
+} from "../../constants/seasonOfBecoming";
 import NatureAndNurture2026 from "../../assets/images/2026/NatureAndNurture2026.png";
 import BipocNeurodivergent from "../../assets/images/2026/bipoc-neurodivergent-support-group.png";
 import QtbipocAdhd2026 from "../../assets/images/2026/qtbipoc-adhd-support-group-2026.png";
@@ -116,6 +122,42 @@ export default function Events() {
     <div className="events-container">
       <h1>Events</h1>
       <div className="events-row">
+        <article
+          className="events-col season-of-becoming-event"
+          itemScope
+          itemType="https://schema.org/Event"
+        >
+          <meta itemProp="name" content="Season of Becoming Support Group" />
+          <meta itemProp="startDate" content="2027-02-24T19:00:00-05:00" />
+          <meta itemProp="endDate" content="2027-04-14T20:30:00-04:00" />
+          <button
+            type="button"
+            className="season-of-becoming-event-flyer"
+            onClick={() =>
+              openModal(
+                SeasonOfBecomingFlyer,
+                SEASON_OF_BECOMING_FLYER_DESCRIPTION
+              )
+            }
+            aria-label={`${SEASON_OF_BECOMING_FLYER_DESCRIPTION} Press Enter or Space to view full flyer.`}
+          >
+            <img
+              src={SeasonOfBecomingFlyer}
+              alt={SEASON_OF_BECOMING_FLYER_DESCRIPTION}
+              itemProp="image"
+              width={1080}
+              height={1350}
+            />
+          </button>
+          <Link
+            to={SEASON_OF_BECOMING_PATH}
+            className="season-of-becoming-event-link"
+            aria-label="Learn More about Season of Becoming Support Group"
+            itemProp="url"
+          >
+            Learn More
+          </Link>
+        </article>
         <article
           className="events-col"
           onClick={() =>
