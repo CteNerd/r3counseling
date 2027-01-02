@@ -12,12 +12,22 @@ test("lists Arelis's individual therapy rate and supervision", () => {
   expect(rate.parentElement?.lastElementChild).toBe(rate);
 });
 
-test("retains the cancellation policy and fees while adding Arelis's fee", () => {
+test("lists Tiffany Cook-King's individual therapy rate", () => {
+  render(<ReadyToRelease />);
+
+  const rate = screen.getByText(/50 min session with Tiffany Cook-King/);
+  expect(rate.tagName).toBe("LI");
+  expect(rate).toHaveTextContent(
+    "Individual Therapy $100.00 — 50 min session with Tiffany Cook-King (under clinical supervision of Dr. Kendra Roberson) — Equity Scale Available"
+  );
+});
+
+test("lists each clinician's cancellation fee", () => {
   render(<ReadyToRelease />);
 
   expect(
     screen.getByText(
-      "In the event that you do not attend your scheduled therapy appointment or fail to reschedule/cancel at least 24 hours prior to your appointment, you will be charged a $75.00 fee (with Tiffany or Niya) or $150.00 (with Nicole or Tiffany Cook-King) or $50.00 (with Arelis)."
+      "In the event that you do not attend your scheduled therapy appointment or fail to reschedule/cancel at least 24 hours prior to your appointment, you will be charged a fee of $75.00 (with Tiffany Luke or Niya), $100.00 (with Tiffany Cook-King), $150.00 (with Nicole Thoms Fuentes), or $50.00 (with Arelis)."
     )
   ).toBeInTheDocument();
 });
